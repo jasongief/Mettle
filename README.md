@@ -7,15 +7,17 @@ If our work assists your research, feel free to give us a star ⭐ and cite us u
 
 ```
 @article{zhou2025mettle,
-  title={Mettle: Meta-Token Learning for Memory-Efficient Audio-Visual Adaptation},
+  title={Mettle: Meta-Token Learning for Memory-Efficient Audio-Visual Adaptation}, 
   author={Zhou, Jinxing and Li, Zhihui and Yu, Yongqiang and Zhou, Yanghao and Guo, Ruohao and Li, Guangyao and Mao, Yuxin and Han, Mingfei and Chang, Xiaojun and Wang, Meng},
-  journal={arXiv preprint arXiv:2506.23271},
-  year={2025}
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence}, 
+  year={2025},
+  pages={1-17},
+  doi={10.1109/TPAMI.2025.3642821}
 }
 ```
 
 
-## 📄 Introduction
+## 📝 Introduction
 **Comparison with Prior Works.** (a) Mainstream parameter-efficient methods for audiovisual adaptation insert learnable adapters within each frozen transformer layer. This alters the original feature output, inducing heavy memory overhead during backpropagation.
 (b) The core idea of our memory-efficient method aims to generate compact meta-tokens via parallel distillation from each transformer layer, preventing gradient propagation through the transformer backbone. 
 (c) Comparison with prior state-of-the-art methods (e.g., DG-SCT and AVMoE) in terms of accuracy, trainable parameters, memory and runtime during training on the AVEL, AVVP, and AVS tasks. The multi-source setting of AVS is illustrated. Swin-V2-L and HTS-AT are used as the visual and audio transformer backbones, respectively. Memory and runtime values represent the per-sample consumption during model training (i.e., batch size = 1).
@@ -26,7 +28,7 @@ If our work assists your research, feel free to give us a star ⭐ and cite us u
 
 
 
-## 📝Requirements and Installation
+## 🤗 Requirements and Installation
 
 - ###### Getting Started
 
